@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campos de Formulários</title>
+    <style type=text/css>
+       body {
+            color: white;
+            background-color: rgb(65, 60, 60);
+        form {
+            margin-bottom: 20px;
+        }
+        fieldset {
+            border-radius: 6px;
+            padding: 15px;
+        }
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .form-row label {
+            min-width: 80px;
+            margin-right: 10px;
+        }
+        .form-row input {
+            flex: 1;
+            padding: 5px;
+        }
+       }
+    </style>
+</head>
+<body>
+    <h3>Componente textarea</h3><!--area para digitar textos-->
+    <form>
+        <label>Descrição:</label><br>
+        
+        <textarea rows="5" cols="63"></textarea>
+    </form>
+
+    <h3>Caixa de seleção</h3>
+    <form>
+        <div class="form-row"><!--alinhando o select com as mesmas classes dos outros campos-->
+            <label>Linguagem de Programação</label>
+            <select style="flex:0; padding:2px;"> 
+                <option></option>
+                <option>C++</option>
+                <option>C#</option>
+                <option>Python</option>
+                <option>Linux</option>
+                <option>PHP</option>
+            </select>
+        </div>
+    </form>
+
+    <h3>Agrupando campos</h3>
+    <form> <!--tags de formularios-->
+        <fieldset>
+            <legend>Dados Pessoais:</legend>
+        
+        <div class="form-row"> <!--alinha os inputs e organiza as labels horizontalmente-->
+            <label>Nome</label>
+            <input>
+        </div>
+        <div class="form-row"> <!--alinha os inputs e organiza as labels horizontalmente-->
+            <label>E-mail</label>
+            <input>
+        </div>
+        <div class="form-row"> <!--alinha os inputs e organiza as labels horizontalmente-->
+            <label>Telefone</label>
+            <input>
+        </div>
+        <br>
+        </fieldset><br>
+    </form>
+    <form>
+        <fieldset>
+            <legend>Experiência Profissionais:</legend>
+        <div class="form-row"> <!--alinha os inputs e organiza as labels horizontalmente-->
+            <label>Formação</label>
+            <input>
+        </div>
+        <div class="form-row"> <!--alinha os inputs e organiza as labels horizontalmente-->
+            <label>Cargo</label>
+            <input>
+        </div>
+        <div class="form-row"> <!--alinha os inputs e organiza as labels horizontalmente-->
+            <label>Função</label>
+            <input>
+        </div>
+        <button>Cadastrar</button>
+        </fieldset>
+    </form>
+    <h3><b>Estilo In-line</b></h3>
+    <p style="color: white;">A desvantagem de usar estilo in-line é que você só poderá fazer<br>
+    alterações diretamente nos elementos.</p>
+    <p style="color: red;">A desvantagem de usar estilo in-line é que você só poderá fazer<br>
+    alterações diretamente nos elementos.</p>
+    <p style="color: yellow;">A desvantagem de usar estilo in-line é que você só poderá fazer<br>
+    alterações diretamente nos elementos.</p>
+</body>
+</html>

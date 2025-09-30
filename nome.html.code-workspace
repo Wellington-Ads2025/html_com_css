@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../Desktop/nome.html"
+		},
+		{
+			"path": "../../Documents/aulahtml"
+		},
+		{
+			"path": "../../Documents/vagner"
+		},
+		{
+			"path": "../pedro"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "aulahtml"
+	}
+}
